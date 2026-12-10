@@ -30,6 +30,7 @@
     { "@type": "CollegeOrUniversity", "name": "Politecnico di Torino" },
     { "@type": "CollegeOrUniversity", "name": "Università degli Studi di Palermo" }
   ],
+  "award": "ElevenLabs Prize, Physical Education Vol. 1 Physical AI hackathon by Mosaico, Milan 2026",
   "sameAs": [
     "https://www.linkedin.com/in/luca-gianforcaro-738842225/",
     "https://github.com/lucagianforcaro"
@@ -152,6 +153,22 @@
   .points li { margin: 0 0 0.45rem; padding-left: 0.2rem; }
   .points li::marker { color: var(--olive); }
 
+  /* Events */
+  .prize { display: inline-flex; align-items: center; gap: 0.45rem; margin: 0 0 0.9rem; padding: 0.2rem 0.85rem; border-radius: 999px; background: var(--ink); color: var(--sand); font-size: 0.85rem; font-weight: 700; letter-spacing: 0.01em; }
+  .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.5rem; margin: 1.25rem 0 0.4rem; padding: 0; list-style: none; max-width: 44rem; }
+  .gallery li:first-child { grid-column: 1 / -1; }
+  .gallery a { display: block; background-image: none; border-radius: 8px; overflow: hidden; }
+  .gallery img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; transition: transform .4s ease; }
+  .gallery li:first-child img { aspect-ratio: 4 / 3; }
+  .gallery li:nth-child(3) img, .gallery li:nth-child(4) img { object-position: center 25%; }
+  .gallery .cert img { object-fit: contain; background: #050c0e; }
+  .event .points { margin-bottom: 1rem; }
+  .gallery a:hover img { transform: scale(1.03); }
+  .credit { font-size: 0.85rem; color: var(--soft); margin: 0; }
+  .event h3 { font-size: 1.5rem; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 0.4rem; max-width: 38rem; }
+  .event .inst { color: var(--soft); margin: 0 0 0.6rem; }
+  .event .meta { margin-bottom: 1rem; }
+
   /* Project */
   .project h3 { font-size: 1.5rem; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 0.5rem; }
   .project .state { display: inline-block; font-size: 0.85rem; color: var(--olive); font-weight: 700; margin-bottom: 1rem; }
@@ -198,6 +215,7 @@
     <nav aria-label="Main">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
+      <a href="#events">Events</a>
       <a href="#education">Education</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
@@ -254,6 +272,30 @@ In parallel, I am bringing computer vision into industry through a side project 
           </div>
         </li>
       </ol>
+    </section>
+
+    <section id="events">
+      <h2>Events</h2>
+      <div class="body event">
+        <span class="prize">★ ElevenLabs Prize winner</span>
+        <h3>Physical Education Vol. 1, Italy's first Physical AI hackathon series</h3>
+        <p class="inst">Organised by Mosaico, with ElevenLabs, AWS, United Ventures and Datapizza among the partners</p>
+        <p class="meta"><span>27 to 29 Nov 2026</span><span>Albert School, Milan</span></p>
+        <p>In 48 hours we taught an SO-101 robotic arm manipulation tasks by imitation learning and gave it a voice. The project won the ElevenLabs prize.</p>
+        <ul class="points">
+          <li><strong>A complete data loop:</strong> teleoperated demonstrations, structured data in Mosaico, training on a cloud GPU (ACT, with SmolVLA as an experiment) and evaluation rollouts on the real arm.</li>
+          <li><strong>Elfo, a voice agent on top of the policies:</strong> an ElevenLabs agent whose LLM understands the request, picks which learned skill to run and explains the robot's progress with real numbers queried from Mosaico. Language for planning, learned policies for motion.</li>
+        </ul>
+        <ul class="tags"><li>SO-101</li><li>Imitation learning</li><li>ACT</li><li>SmolVLA</li><li>Mosaico</li><li>ElevenLabs Agents</li></ul>
+        <ul class="gallery">
+          <li><a href="hackathon/mosaico-team.jpg" target="_blank" rel="noopener"><img src="hackathon/mosaico-team.jpg" alt="Teams working on robot arms and laptops at the Mosaico hackathon in Milan" loading="lazy" width="1600" height="1201"></a></li>
+          <li class="cert"><a href="hackathon/mosaico-certificate.jpg" target="_blank" rel="noopener"><img src="hackathon/mosaico-certificate.jpg" alt="Certificate presented to Luca Gianforcaro for Physical Education Vol. 1, Mosaico, Milan, 27 to 29 November 2026. Skills applied: imitation learning, data management, text to speech" loading="lazy" width="1600" height="1422"></a></li>
+          <li><a href="hackathon/mosaico-teleop.jpg" target="_blank" rel="noopener"><img src="hackathon/mosaico-teleop.jpg" alt="Luca teleoperating a pink follower arm towards a small object" loading="lazy" width="1201" height="1600"></a></li>
+          <li><a href="hackathon/mosaico-leader-arm.jpg" target="_blank" rel="noopener"><img src="hackathon/mosaico-leader-arm.jpg" alt="Luca moving the leader arm to record a demonstration" loading="lazy" width="1201" height="1600"></a></li>
+          <li><a href="hackathon/mosaico-follower-arm.jpg" target="_blank" rel="noopener"><img src="hackathon/mosaico-follower-arm.jpg" alt="Orange follower arm stacking green cubes" loading="lazy" width="1600" height="1201"></a></li>
+        </ul>
+        <p class="credit">Photos by @lea_sarra</p>
+      </div>
     </section>
 
     <section id="education">
